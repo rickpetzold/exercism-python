@@ -1,0 +1,36 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Run current file (main script)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}", // runs the file you have open
+            "cwd": "${fileDirname}", // or "${workspaceFolder}"
+            "console": "integratedTerminal", // so you can read input/prints
+            "justMyCode": true, // set false to step into site-packages
+            "subProcess": true, // debug child processes too
+            "envFile": "${workspaceFolder}/.env", // optional; load env vars
+            "args": [
+                "this is a long ass string"
+            ]
+        },
+        {
+            "name": "Python: Run as module (python -m package.module)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "your_package.cli", // e.g. "mypkg.app" or "mypkg.__main__"
+            "cwd": "${workspaceFolder}", // must be project root so imports work
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "subProcess": true,
+            "envFile": "${workspaceFolder}/.env",
+            "args": [
+                // "serve", "--port", "8000"
+            ]
+        }
+    ]
+}
